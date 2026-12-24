@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+smart_manufacturing.egg-info/
+logs/
+artifacts/
